@@ -6,6 +6,14 @@ Zotitle
 
 Simple Zotero plugin to change the titles of selected Zotero items into `UPPERCASE`, `lowercase`, `Sentence case`, `Title Case`, or `Headline-style capitalization`.
 
+**Edit multiple titles**
+
+Select the items in Zotero, right-click the selection, and choose a style under **Change title case**.
+
+| Lowercase | Headline style |
+| --- | --- |
+| [<img src="docs/zotitle-lowercase.png" width="280" alt="Six selected titles in lowercase">](docs/zotitle-lowercase.png) | [<img src="docs/zotitle-headline-style.png" width="280" alt="The same six titles in headline style">](docs/zotitle-headline-style.png) |
+
 If you find any issues or have any comments or suggestions, please let me know by creating an issue.
 
 ### Forthcoming updates 
